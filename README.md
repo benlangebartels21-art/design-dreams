@@ -1,36 +1,64 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Design Dreams 🚗✨
+
+A web-based platform where people can **design, visualize, and test their car creations** in real-time with physics simulation.
+
+## Features
+
+### 🎨 Car Designer
+- **Real-time 3D Visualization** — See your design update instantly as you adjust parameters
+- **Body Dimensions** — Control length, width, and height
+- **Wheel Configuration** — Adjust wheel radius and width  
+- **Engine & Performance** — Set horsepower and vehicle mass
+- **Color Customization** — Pick any color for your car body
+- **Performance Stats** — View power-to-weight ratio and estimated 0-60 time
+
+### 🏁 Physics Simulation & Testing
+- **Realistic Physics** — Gravity, friction, and acceleration
+- **Interactive Controls** — Drive your car with keyboard (Arrow Keys or WASD)
+- **3D Environment** — Test on a virtual track with grid reference
+- **Orbital Camera** — Rotate view with mouse drag, zoom in/out
+
+## Tech Stack
+
+- **Frontend:** Next.js 15 + React 19
+- **3D Graphics:** Three.js + React Three Fiber
+- **Physics:** Cannon.js
+- **State:** Zustand
+- **Styling:** Tailwind CSS
+- **Language:** TypeScript
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+# Install dependencies
+npm install
+
+# Start development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) to begin.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Controls
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **W / ⬆️** — Forward acceleration
+- **S / ⬇️** — Reverse
+- **A / ⬅️** — Turn left
+- **D / ➡️** — Turn right
+- **Mouse Drag** — Rotate view
+- **Mouse Scroll** — Zoom
+- **Green Button** — Start simulation
+- **Sliders** — Adjust design (disabled during simulation)
 
-## Learn More
+## Future
 
-To learn more about Next.js, take a look at the following resources:
+- Multiplayer design collaboration
+- Track builder
+- Design marketplace
+- Buildings & structures
+- VR/AR previews
+- Manufacturing integration
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Built by Ben Lange-Bartels
