@@ -1,22 +1,45 @@
-# Design Dreams 🚗✨
+# Design Dreams 🎨✨
 
-A web-based platform where people can **design, visualize, and test their car creations** in real-time with physics simulation.
+A **free, open platform where anyone can design anything** — cars, buildings, furniture, products, structures — and bring their imagination to life in 3D. Visualize, test, and share your creations with the world.
 
-## Features
+## What You Can Design
 
-### 🎨 Car Designer
-- **Real-time 3D Visualization** — See your design update instantly as you adjust parameters
-- **Body Dimensions** — Control length, width, and height
-- **Wheel Configuration** — Adjust wheel radius and width  
-- **Engine & Performance** — Set horsepower and vehicle mass
-- **Color Customization** — Pick any color for your car body
-- **Performance Stats** — View power-to-weight ratio and estimated 0-60 time
+### 🚗 Vehicles
+- Cars, trucks, motorcycles, and more
+- Customize dimensions, wheels, engine power, mass
+- Test with physics simulation — drive it!
+- 0-60 performance calculations
 
-### 🏁 Physics Simulation & Testing
-- **Realistic Physics** — Gravity, friction, and acceleration
-- **Interactive Controls** — Drive your car with keyboard (Arrow Keys or WASD)
-- **3D Environment** — Test on a virtual track with grid reference
-- **Orbital Camera** — Rotate view with mouse drag, zoom in/out
+### 🏢 Buildings
+- Houses, skyscrapers, structures
+- Adjust dimensions, floors, materials, roof types
+- Real-time 3D preview
+- Windows, colors, architectural styles
+
+### 🛋️ Furniture
+- Chairs, tables, desks, beds
+- Material selection (wood, metal, fabric, plastic)
+- Custom dimensions and colors
+- Interior design visualization
+
+### 📱 Products
+- Consumer electronics, gadgets, tools
+- Detailed customization
+- Color and material options
+
+### 🏗️ Structures
+- Bridges, towers, engineering projects
+- Structural design and visualization
+- Coming soon: stress testing and physics simulation
+
+## Platform Features
+
+- **Multi-Designer Support** — Start with cars & buildings, expanding to all design types
+- **Real-Time 3D Visualization** — See changes instantly as you design
+- **Physics Simulation** — Test your designs (vehicles come with full physics)
+- **Cloud-Based** — No installation needed, design from anywhere
+- **Community Gallery** — Browse, like, and get inspired by others' designs
+- **Save & Share** — Keep your designs and share with the world
 
 ## Tech Stack
 
@@ -27,17 +50,23 @@ A web-based platform where people can **design, visualize, and test their car cr
 - **Styling:** Tailwind CSS
 - **Language:** TypeScript
 
-## Getting Started
+## 🚀 Live Platform
+
+**Visit:** https://design-dreams.vercel.app (coming soon)
+
+## Getting Started Locally
 
 ```bash
-# Install dependencies
+# Clone and setup
+git clone <repo>
+cd design-dreams
 npm install
 
-# Start development server
+# Start dev server
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) to begin.
+Open [http://localhost:3000](http://localhost:3000)
 
 ## Controls
 
